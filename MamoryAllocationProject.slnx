@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MamoryAllocationProject/MamoryAllocationProject.vcxproj" Id="73566457-b071-4440-8b3e-f3709fa734c4" />
+</Solution>
