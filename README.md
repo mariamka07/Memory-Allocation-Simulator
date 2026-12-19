@@ -4,7 +4,7 @@ First / Best / Worst Fit using a Linked List of Memory Blocks (C++)
 ## Team
 - Member 1: ziad ahmed nabil
 - Member 2: Mohaned Wageih
-- Member 3: AbdelRahman Mohamed
+- Member 3: Abdelrahman Mohamed habib
 - Member 4: Mariam Mohamed Ali
 
 
