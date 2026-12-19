@@ -1,1 +1,13 @@
-# Memory-Allocation-Simulator
+# Memory Allocation Simulator
+First / Best / Worst Fit using a Linked List of Memory Blocks (C++)
+
+## Team
+- Member 1: ...
+- Member 2: ...
+- Member 3: ...
+- Member 4: ...
+
+## Files
+- MemoryManager.h / MemoryManager.cpp: the linked list and the algorithms
+- main.cpp: console demos
+- Source.cpp: Windows GUI (use one of main.cpp / Source.cpp at a time)
