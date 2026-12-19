@@ -2,10 +2,10 @@
 First / Best / Worst Fit using a Linked List of Memory Blocks (C++)
 
 ## Team
-- Member 1: ...
-- Member 2: ...
-- Member 3: ...
-- Member 4: ...
+- Member 1: Mariam Mohamed Ali
+- Member 2: Mohaned Wageih
+- Member 3: Ziad Ahmed
+- Member 4: AbdelRahman Mohamed
 
 ## Files
 - MemoryManager.h / MemoryManager.cpp: the linked list and the algorithms
