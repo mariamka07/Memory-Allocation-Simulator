@@ -2,9 +2,9 @@
 First / Best / Worst Fit using a Linked List of Memory Blocks (C++)
 
 ## Team
-- Member 1: Mariam Mohamed Ali
+- Member 1:ziad ahmed nabil
 - Member 2: Mohaned Wageih
-- Member 3: Ziad Ahmed
+- Member 3: Mariam Mohamed Ali
 - Member 4: AbdelRahman Mohamed
 
 ## Files
